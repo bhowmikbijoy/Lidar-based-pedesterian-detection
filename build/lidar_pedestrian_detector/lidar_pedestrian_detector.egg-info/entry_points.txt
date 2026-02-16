@@ -1,0 +1,3 @@
+[console_scripts]
+dbscan_pedestrian_node = lidar_pedestrian_detector.dbscan_pedestrian_node:main
+
